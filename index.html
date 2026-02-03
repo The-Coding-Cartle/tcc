@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ytp — Hybrid Habit Tracker</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main class="page">
+      <header class="header glass">
+        <div>
+          <p class="eyebrow">ytp / Dark Neon OS</p>
+          <h1>Hybrid Habit + To-Do Dashboard</h1>
+          <p class="subhead">
+            Anchor tasks to habits, track elastic tiers, and evolve your 30-day power level.
+          </p>
+        </div>
+        <div class="power-card glass">
+          <div class="power-header">
+            <span>Habit Strength</span>
+            <strong>Lv. 72</strong>
+          </div>
+          <div class="power-meter">
+            <div class="power-fill"></div>
+          </div>
+          <p class="caption">Consistency last 30 days: 84%</p>
+        </div>
+      </header>
+
+      <section class="grid">
+        <div class="column">
+          <div class="section-head">
+            <h2>Habit Stream</h2>
+            <button class="ghost">+ Add Habit</button>
+          </div>
+          <article class="card glass tier-mini">
+            <div class="card-head">
+              <h3>Morning Hydration</h3>
+              <span class="tier">Mini</span>
+            </div>
+            <p>After coffee, drink 500ml water.</p>
+            <div class="stack">
+              <span>After ☕ Coffee</span>
+              <span>Do 💧 Hydration</span>
+            </div>
+            <button class="cta">Mark Mini</button>
+          </article>
+
+          <article class="card glass tier-plus">
+            <div class="card-head">
+              <h3>Neon Focus Sprint</h3>
+              <span class="tier">Plus</span>
+            </div>
+            <p>45 minutes of deep work + 5-minute reset.</p>
+            <div class="stack">
+              <span>After 📓 Planning</span>
+              <span>Do 🧠 Focus</span>
+            </div>
+            <button class="cta">Mark Plus</button>
+          </article>
+
+          <article class="card glass tier-elite">
+            <div class="card-head">
+              <h3>Elite Night Shutdown</h3>
+              <span class="tier">Elite</span>
+            </div>
+            <p>Device off, 10-minute reflection, lights out by 11.</p>
+            <div class="stack">
+              <span>After 🌙 Wind Down</span>
+              <span>Do 💤 Sleep</span>
+            </div>
+            <button class="cta">Mark Elite</button>
+          </article>
+        </div>
+
+        <div class="column">
+          <div class="section-head">
+            <h2>Eisenhower Matrix</h2>
+            <button class="ghost">+ Add Task</button>
+          </div>
+          <div class="matrix">
+            <div class="matrix-card glass urgent">
+              <h4>Urgent + Important</h4>
+              <ul>
+                <li class="task decay-overdue">Ship onboarding flow</li>
+                <li class="task">Finalize sprint goals</li>
+              </ul>
+            </div>
+            <div class="matrix-card glass">
+              <h4>Not Urgent + Important</h4>
+              <ul>
+                <li class="task">Refactor habit scoring</li>
+                <li class="task decay-warning">Prepare stakeholder deck</li>
+              </ul>
+            </div>
+            <div class="matrix-card glass">
+              <h4>Urgent + Not Important</h4>
+              <ul>
+                <li class="task decay-overdue">Email support follow-ups</li>
+                <li class="task">Triage feedback form</li>
+              </ul>
+            </div>
+            <div class="matrix-card glass">
+              <h4>Not Urgent + Not Important</h4>
+              <ul>
+                <li class="task">Curate focus playlist</li>
+                <li class="task decay-warning">Reorganize workspace</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="focus glass">
+        <div>
+          <h2>Daily Focus</h2>
+          <p class="subhead">Fast wins that keep momentum high.</p>
+        </div>
+        <div class="focus-row">
+          <div class="focus-chip">✅ 10-min mobility</div>
+          <div class="focus-chip">⚡ Plan tomorrow</div>
+          <div class="focus-chip">🔒 Inbox zero</div>
+          <div class="focus-chip">🌿 15-min walk</div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
